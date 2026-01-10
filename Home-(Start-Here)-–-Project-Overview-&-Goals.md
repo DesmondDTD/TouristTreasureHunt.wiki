@@ -17,4 +17,4 @@ An Android app that turns a trip to the Oregon Coast into a treasure hunt. Users
   - [ ] Finish screen with optional share feature
 
 **Team**
-Jackson (Android/Architecture) • Salem [LN] (Content/Schema/Privacy) • Desmond [LN] (UX/Compose/Testing)
+Jackson Perkins(Android/Architecture) • Salem Demssie(Content/Schema/Privacy) • Desmond Delaney(UX/Compose/Testing)
