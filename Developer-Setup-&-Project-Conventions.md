@@ -6,7 +6,6 @@ _Last updated: 2026-01-09 • Owner: Desmond_
 - Google Play Services + Emulator with Google APIs
 
 ## Get the code
-```bat
 git clone https://github.com/DesmondDTD/Tourist-Treasure-Hunt.git
 cd Tourist-Treasure-Hunt
 gradlew.bat assembleDebug
