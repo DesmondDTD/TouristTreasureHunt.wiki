@@ -10,7 +10,7 @@ _Last updated: 2026-01-09 • Owner: Desmond_
 git clone https://github.com/DesmondDTD/Tourist-Treasure-Hunt.git
 cd Tourist-Treasure-Hunt
 gradlew.bat assembleDebug
-
+```
 
 ## Run
 - Open in Android Studio → **Sync** → Run on emulator or device.
