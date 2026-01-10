@@ -29,15 +29,11 @@ gradlew.bat assembleDebug
 
 ## Project layout
 app/src/main/java/com/example/touriststreasurehunt/
+```
   ui/    # Compose screens
   model/ # data classes
   data/  # cache/loader, repositories
+```
 
 ## .gitignore (kept)
 Android defaults. **Do not commit** keystores or `local.properties`.
-
-- Typical entries:
-  - `.gradle/`, `**/build/`, `.cxx/`, `.externalNativeBuild/`
-  - `.idea/`, `*.iml`, `.DS_Store`, `Thumbs.db`
-  - `local.properties`
-  - `*.jks`, `*.keystore*`, `secrets*.json`
