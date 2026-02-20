@@ -1,20 +1,17 @@
 # System Design
-_Last updated: 2026-01-09 • Owner: Jackson_
+_Last updated: 2026-02-19 • Owner: Team_
 
-## Architecture
-- Android app (Compose, Kotlin, Navigation).
-- Domain use-cases: buildHunt(), gateByProximity(), persistProgress().
-- Data: local JSON pack + DataStore/Room cache (offline useage); optional remote refresh.
+## High-level components
+- **UI (Compose screens):** objective selection, clue progression, destination reveal, about.
+- **Data layer:** JSON loader + offline cache, repository mapping to app models.
+- **Persistence:** DataStore to save/resume active hunt progress.
 
-**Component Diagram (text)**  
-UI (Compose screens) ⇄ Domain (use-cases) ⇄ Data (cache + loader)  
-Location: FusedLocationProvider (balanced accuracy, 10sec cadence)
-
-## Data Model
-- `Objective(id, label)`  
-- `Clue(tier, text, proximityMeters)`  
-- `Destination(name, lat, lon, clues[])`  
-- `Hunt(objectives[], destinations[])`
-
-## Traceability sketch
-Findings → (User stories + Risks + NFRs) → MVP scope ↔ Metrics.  
+## Data flow (offline-first)
+1. App requests destinations via `HuntRepository.loadDestinations()`
+2. Repository loads JSON via `HuntDataStore.loadJson(context)`
+3. DataStore:
+   - returns cached JSON if present and schema matches
+   - otherwise copies JSON from `assets/locations_hints.json` into app storage and returns it
+4. Repository parses JSON into `LocationHintsFile` and maps it into `Destination + Clue` models
+5. UI displays destinations/clues and drives progression
+6. Progress state is written to DataStore after changes (tier/destination index/etc.)
