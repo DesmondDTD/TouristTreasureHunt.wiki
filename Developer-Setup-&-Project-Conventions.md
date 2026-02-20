@@ -1,5 +1,5 @@
 # Developer Setup & Project Conventions
-_Last updated: 2026-01-09 • Owner: Desmond_
+_Last updated: 2026-02-19 • Owner: Desmond_
 
 ## Prereqs
 - Android Studio Giraffe+ • Android SDK 34 • JDK 17 
@@ -27,13 +27,16 @@ gradlew.bat assembleDebug
 - Emulator → **Extended controls → Location**: set `lat/lon` to test clue promotions (WIP ATM).
 - Tip: start far (> 3000 m), then step closer (≈1000 m → ≈250 m) to trigger tier promotion.
 
+## Offline cache verification
+- First run seeds cache from `assets/locations_hints.json`.
+- Turn off network / airplane mode -> relaunch -> hunt should still load (cached JSON).
+- If you changed JSON structure/content in a way that breaks parsing: bump `SCHEMA_VERSION` in `HuntDataStore` or uninstall/reinstall the app to clear stale cache.
+
 ## Project layout
 app/src/main/java/com/example/touriststreasurehunt/
-```
-  ui/    # Compose screens
-  model/ # data classes
-  data/  # cache/loader, repositories
-```
+- ui/    # Compose screens
+- model/ # data classes + JSON DTOs
+- data/  # cache/loader, repositories, persistence (DataStore)
 
 ## .gitignore (kept)
 Android defaults. **Do not commit** keystores or `local.properties`.
