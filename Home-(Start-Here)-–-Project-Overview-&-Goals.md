@@ -1,20 +1,12 @@
-# Tourist’s Treasure Hunt — Start Here
-_Last updated: 2026-01-09 • Owner: Jackson_
+# Project Overview & Goals
+_Last updated: 2026-02-19 • Owner: Team_
 
-**What this is**  
-An Android app that turns a trip to the Oregon Coast into a treasure hunt. Users will begin by picking objectives (like coffee, short hike, rainy day, etc.), and the app will reveal a destination through a 3-tiered clue system that gets more and more specific as they approach.
+**Tourist’s Treasure Hunt** is an Android (Jetpack Compose) app that helps travelers explore the Oregon Coast through a “treasure hunt” experience. Users select travel objectives and receive tiered clues that reveal a destination as they get closer (GPS-based), with a manual reveal fallback for demos/testing.
 
-**Who benefits**
-- Travelers who want a playful, curated, and fun way to explore.
-- Local businesses and attractions that may not get the attention they deserve.
-
-**Success looks like**
-- MVP demo checklist:
-  - [ ] Objective picker → builds a hunt
-  - [ ] Clue screen with estimated distance & clue promotion by proximity
-  - [ ] Manual reveal fallback
-  - [ ] Offline continuity
-  - [ ] Finish screen with optional share feature
-
-**Team**
-Jackson Perkins(Android/Architecture) • Salem Demssie(Content/Schema/Privacy) • Desmond Delaney(UX/Compose/Testing)
+## Demo success checklist (MVP)
+- [x] User can select objectives and start a hunt
+- [x] App loads real hunt locations + clues from `locations_hints.json`
+- [x] Clue progression (tier gating) works (GPS or manual reveal)
+- [x] Offline-first: app still works without network (cached hunt JSON)
+- [x] Progress persistence: leaving/reopening resumes hunt state (DataStore)
+- [ ] (Optional) Destination “Found” UX polish (confetti, share, etc.)
