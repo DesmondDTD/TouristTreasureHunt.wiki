@@ -1,8 +1,8 @@
 # Requirements & Scope
 _Last updated: 2026-02-19 • Owner: Team_
 
-## Key features (condensed)
-- Objective selection → generates a hunt.
+## Key features
+- Objective selection -> generates a hunt.
 - Tiered clue progression: clues become more specific as proximity increases.
 - Manual reveal fallback for demos/accessibility/testing.
 - **Static content pipeline:** destinations + clues are sourced from `assets/locations_hints.json`.
