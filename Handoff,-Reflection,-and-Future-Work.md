@@ -15,7 +15,7 @@ _Last updated: 2026-03-09 • Owner: Team_
 - Strengthen automated tests (add tests for reveal screen + objective filtering edge cases).
 - Optional admin workflow for submissions + review queue (post-MVP).
 
-## Tips for the next team
+## Tips
 - Treat `locations_hints.json` as the single source of truth; keep objective tags consistent with the app’s objective IDs.
 - Bump `SCHEMA_VERSION` when JSON schema/content changes to avoid stale cached content during development/testing.
 - Keep manual reveal as a permanent fallback for demos and accessibility.
