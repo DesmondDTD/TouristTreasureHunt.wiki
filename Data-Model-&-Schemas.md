@@ -12,6 +12,7 @@ Each item:
 - `displayName` (string)
 - `lat` (double)
 - `lng` (double)
+- `objectives` (array of strings) — objective tags used for filtering (e.g., `["scenic"]`)
 - `hints` (array)
 
 Each hint:
@@ -27,6 +28,8 @@ Each hint:
   - lat: [-90, 90]
   - lng: [-180, 180]
 - `slug` is unique across items.
+- Each destination has at least 1 objective tag.
+- Objective tags are valid IDs from the app objective list (e.g., `scenic | history | adventure`).
 
 ## Persistence schema (DataStore)
 Stored locally (on-device):
