@@ -1,18 +1,22 @@
 # Release Plan & Notes
-_Last updated: 2026-02-19 • Owner: Jackson_
+_Last updated: 2026-03-09 • Owner: Jackson_
 
 ## Milestone M1 (Prototype)
 - Objective selector, clue screen, manual reveal, finish and share.
 - Known issues: emulator GPS inconsistencies; limited content set.
 
 ## Milestone M2 (MVP)
-- JSON-backed curated content pack v1 (assets).
+- JSON-backed curated content pack v1 (assets) with coordinates + objective tags.
+- Objective-based filtering (none/all = include all; subset = filter destinations).
 - Offline-first cache (seed from assets, schema-version invalidation).
-- Progress persistence using DataStore (resume hunt after restart).
-- Accessibility validation pass (font scaling, contrast, touch targets).
+- Progress persistence (resume hunt after restart; includes selected objectives).
+- Intro screen + cleaner entry flow (About + permission entry points centralized).
+- Location Found screen after tier-3 completion + Maps deep link (browser fallback on emulator/no-maps).
+- Accessibility improvements (text scaling/contrast validation) + automated Compose UI test coverage.
 - Internal Play track build (optional).
 
 ## Release Notes (rolling)
-- **v0.3.0** — JSON is source of truth; offline cache + DataStore progress persistence.
+- **v0.4.0** — Intro screen, objective filtering, Location Found screen, Maps deep link + browser fallback, accessibility improvements + Compose UI tests.
+- **v0.3.0** — JSON is source of truth; offline cache + progress persistence.
 - **v0.2.0** — Activity Result API for permissions; distance auto-promotion.
 - **v0.1.0** — First playable demo.
