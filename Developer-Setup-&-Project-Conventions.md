@@ -18,14 +18,24 @@ gradlew.bat assembleDebug
 - Command-line (macOS/Linux): `./gradlew assembleDebug`
 - Command-line (Windows): `gradlew.bat assembleDebug`
 
+## Objective filtering
+- Destinations in `locations_hints.json` include an `objectives` field (e.g., `["scenic"]`).
+- If none or all objectives are selected, the hunt includes all destinations.
+- If a subset is selected, only destinations matching at least one selected objective tag are included.
+
 ## Test
 - **Unit tests:** `./gradlew testDebugUnitTest`
 - **UI tests (instrumented):** `./gradlew connectedDebugAndroidTest`
 - **CI:** GitHub Actions runs assemble, lint, unit/UI tests on pull requests.
 
 ## GPS Emulation
-- Emulator → **Extended controls → Location**: set `lat/lon` to test clue promotions (WIP ATM).
+- Emulator -> **Extended controls -> Location**: set `lat/lon` to test clue promotions (to test clue promotions).
 - Tip: start far (> 3000 m), then step closer (≈1000 m → ≈250 m) to trigger tier promotion.
+
+## Maps deep link testing
+- The Location Found screen includes an **Open in Maps** button.
+- On emulators without Google Maps installed, the app falls back to opening the location in a browser.
+- For full Maps-app testing, use an AVD with Google Play and install Google Maps (or test on a physical device).
 
 ## Offline cache verification
 - First run seeds cache from `assets/locations_hints.json`.
@@ -40,3 +50,7 @@ app/src/main/java/com/example/touriststreasurehunt/
 
 ## .gitignore (kept)
 Android defaults. **Do not commit** keystores or `local.properties`.
+
+### UI test notes (Compose)
+- Compose UI tests run from `app/src/androidTest/...` using `./gradlew connectedDebugAndroidTest`.
+- If Gradle fails with Compose BOM version conflicts, ensure the androidTest Compose BOM matches the project’s Compose BOM.
