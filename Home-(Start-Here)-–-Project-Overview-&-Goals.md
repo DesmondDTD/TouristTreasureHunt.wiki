@@ -1,5 +1,5 @@
 # Project Overview & Goals
-_Last updated: 2026-03-09 • Owner: Team_
+_Last updated: 2026-04-30 • Owner: Team_
 
 **Tourist’s Treasure Hunt** is an Android (Jetpack Compose) app that helps travelers explore the Oregon Coast through a “treasure hunt” experience. Users select travel objectives and receive tiered clues that reveal a destination as they get closer (GPS-based), with a manual reveal fallback for demos/testing. The MVP uses a JSON content pack as the source of truth for destinations and supports offline-first behavior and resuming progress between app sessions.
 
@@ -14,3 +14,4 @@ _Last updated: 2026-03-09 • Owner: Team_
 - [x] Offline-first: app still works without network (cached hunt JSON)
 - [x] Progress persistence: leaving/reopening resumes hunt state (including selected objectives)
 - [x] Accessibility improvements started (text scaling/contrast validation) + automated Compose UI test coverage added
+- [x] Expanded content pack: added 15 new destinations to `locations_hints.json` (coordinates, tagged objectives, 3-tier hints).
