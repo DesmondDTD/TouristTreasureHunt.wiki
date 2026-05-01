@@ -1,5 +1,5 @@
 # Requirements & Scope
-_Last updated: 2026-04-30 • Owner: Team_
+_Last updated: 2026-04-30_
 
 ## Key features
 - Intro screen provides a clean entry point and centralizes About + location permission entry.
