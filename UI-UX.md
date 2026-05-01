@@ -1,5 +1,5 @@
 # UI/UX
-_Last updated: 2026-03-09 • Owner: Desmond_
+_Last updated: 2026-04-30_
 
 - Screens: **Intro** (Start/Resume + About + permission entry), objective picker, clue progression (tiered hints), **Location Found** (destination reveal + Open in Maps), finish/share.
 - Objective filtering: selecting a subset of objectives filters which destinations appear in the hunt (none/all = include all).
