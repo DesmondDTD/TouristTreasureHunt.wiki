@@ -1,5 +1,5 @@
 # Decision Log
-_Last updated: 2026-02-19 • Owner: Team_
+_Last updated: 2026-04-30_
 
 Use short entries: **Question • Options • Decision • Rationale • Date • Owner**
 
