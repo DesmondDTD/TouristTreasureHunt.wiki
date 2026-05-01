@@ -10,3 +10,4 @@ _Last updated: 2026-04-30_
 | R5 | Objective filtering/data mismatch | M | M | Validate JSON `objectives` tags against supported objective IDs; default behavior none/all = include all; add UI test for filtering |
 | R6 | Maps deep link inconsistencies (emulator/no Maps app) | M | L | Use browser fallback for Google Maps URL; test on physical device; document emulator limitations in Dev Setup |
 | R7 | Regression risk as features grow | M | M | Maintain automated Compose UI smoke tests; run `connectedDebugAndroidTest` in CI/PRs |
+| R8 | Content quality regressions as data increases | M | M | Use validator checklist; spot-check new entries; add a simple “JSON load” smoke test |
