@@ -1,5 +1,5 @@
 # Security & Privacy (PbD)
-_Last updated: 2026-03-09 • Owner: Jackson_
+_Last updated: 2026-04-30_
 
 - **Default:** On-device processing; no raw location leaves the device. Hunt content is bundled in-app (assets) and cached locally for offline use.
 - **User control:** Just-in-time location permission prompts; user can deny and still use Manual Reveal; app provides a clear path to Settings when needed.
