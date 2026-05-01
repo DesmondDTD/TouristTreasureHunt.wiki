@@ -1,5 +1,5 @@
 # System Design
-_Last updated: 2026-03-09 • Owner: Team_
+_Last updated: 2026-04-30_
 
 ## High-level components
 - **UI (Compose screens/activities):** Intro (Start/Resume + permissions/About entry), objective selection, clue progression, destination reveal (“Location Found”), finish/about.
