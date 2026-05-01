@@ -1,5 +1,5 @@
 # Data Model & Schemas
-_Last updated: 2026-04-30 • Owner: Salem_
+_Last updated: 2026-04-30_
 
 ## Content JSON schema (assets/locations_hints.json)
 Top-level fields:
