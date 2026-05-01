@@ -1,5 +1,5 @@
 # Demo Scripts
-_Last updated: 2026-03-09 • Owner: Team_
+_Last updated: 2026-04-30_
 
 ## MVP Demo (5 min)
 1. Launch -> show **Intro screen** (Resume indicator if applicable).
