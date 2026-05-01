@@ -1,5 +1,5 @@
 # Release Plan & Notes
-_Last updated: 2026-03-09 • Owner: Jackson_
+_Last updated: 2026-04-30 • Owner: Jackson_
 
 ## Milestone M1 (Prototype)
 - Objective selector, clue screen, manual reveal, finish and share.
@@ -16,6 +16,7 @@ _Last updated: 2026-03-09 • Owner: Jackson_
 - Internal Play track build (optional).
 
 ## Release Notes (rolling)
+- **v0.5.0** — Added 15 new Oregon Coast destinations to the JSON content pack.
 - **v0.4.0** — Intro screen, objective filtering, Location Found screen, Maps deep link + browser fallback, accessibility improvements + Compose UI tests.
 - **v0.3.0** — JSON is source of truth; offline cache + progress persistence.
 - **v0.2.0** — Activity Result API for permissions; distance auto-promotion.
