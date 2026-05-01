@@ -1,5 +1,5 @@
 # Developer Setup & Project Conventions
-_Last updated: 2026-02-19 • Owner: Desmond_
+_Last updated: 2026-04-30 • Owner: Desmond_
 
 ## Prereqs
 - Android Studio Giraffe+ • Android SDK 34 • JDK 17 
@@ -54,3 +54,8 @@ Android defaults. **Do not commit** keystores or `local.properties`.
 ### UI test notes (Compose)
 - Compose UI tests run from `app/src/androidTest/...` using `./gradlew connectedDebugAndroidTest`.
 - If Gradle fails with Compose BOM version conflicts, ensure the androidTest Compose BOM matches the project’s Compose BOM.
+
+## Content sanity check
+- Verify app loads all destinations from JSON (Start Hunt button is enabled).
+- Test objective filtering by selecting one objective and confirming only the matching destinations appear.
+- If content changes do not appear, uninstall and reinstall to clear cached JSON.
