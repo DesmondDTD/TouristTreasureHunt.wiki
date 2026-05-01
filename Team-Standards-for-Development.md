@@ -1,5 +1,5 @@
 # Team Standards for Development
-_Last updated: 2026-03-09 • Owner: Salem_
+_Last updated: 2026-04-30_
 
 ## Communication
 - Discord: #treasure-hunt • Standup: async Mon–Fri by 10am
