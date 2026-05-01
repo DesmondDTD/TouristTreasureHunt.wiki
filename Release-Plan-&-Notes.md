@@ -1,5 +1,5 @@
 # Release Plan & Notes
-_Last updated: 2026-04-30 • Owner: Jackson_
+_Last updated: 2026-04-30_
 
 ## Milestone M1 (Prototype)
 - Objective selector, clue screen, manual reveal, finish and share.
