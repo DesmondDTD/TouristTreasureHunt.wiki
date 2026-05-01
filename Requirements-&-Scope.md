@@ -1,5 +1,5 @@
 # Requirements & Scope
-_Last updated: 2026-03-09 • Owner: Team_
+_Last updated: 2026-04-30 • Owner: Team_
 
 ## Key features
 - Intro screen provides a clean entry point and centralizes About + location permission entry.
@@ -11,6 +11,7 @@ _Last updated: 2026-03-09 • Owner: Team_
 - **Offline-first:** JSON is cached locally on first run and reused (schema-versioned).
 - **Progress persistence:** hunt state is stored locally so the user can resume (includes selected objectives).
 - **Location Found screen:** shown after tier-3 completion for each destination, with an **Open in Maps** deep link (browser fallback on emulator/no-maps).
+- Content scale: destinations lie within JSON and can be expanded without code changes; each destination includes objective tags, lat and long coordinates, and 3-tier hints.
 
 ## Metrics
 - App can launch and start a hunt in < 5 seconds on emulator/device.
