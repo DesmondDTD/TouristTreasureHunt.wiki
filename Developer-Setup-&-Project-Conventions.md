@@ -1,5 +1,5 @@
 # Developer Setup & Project Conventions
-_Last updated: 2026-04-30 • Owner: Desmond_
+_Last updated: 2026-04-30_
 
 ## Prereqs
 - Android Studio Giraffe+ • Android SDK 34 • JDK 17 
