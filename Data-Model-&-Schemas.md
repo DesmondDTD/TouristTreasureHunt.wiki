@@ -1,5 +1,5 @@
 # Data Model & Schemas
-_Last updated: 2026-02-19 • Owner: Salem_
+_Last updated: 2026-04-30 • Owner: Salem_
 
 ## Content JSON schema (assets/locations_hints.json)
 Top-level fields:
@@ -30,6 +30,9 @@ Each hint:
 - `slug` is unique across items.
 - Each destination has at least 1 objective tag.
 - Objective tags are valid IDs from the app objective list (e.g., `scenic | history | adventure`).
+- Each destination includes `objectives` tags and a complete 3-tier hint chain.
+- Coordinates are now required (no `null` for lat or lng).
+- Total destinations currently in our JSON: 18.
 
 ## Persistence schema (DataStore)
 Stored locally (on-device):
