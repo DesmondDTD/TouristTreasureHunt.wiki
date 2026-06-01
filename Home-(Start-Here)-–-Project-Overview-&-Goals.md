@@ -15,3 +15,6 @@ _Last updated: 2026-04-30_
 - [x] Progress persistence: leaving/reopening resumes hunt state (including selected objectives)
 - [x] Accessibility improvements started (text scaling/contrast validation) + automated Compose UI test coverage added
 - [x] Expanded content pack: added 15 new destinations to `locations_hints.json` (coordinates, tagged objectives, 3-tier hints).
+- [x] GPS proximity updates verified in emulator using high-accuracy location updates
+- [x] Manual Reveal remains as the user-facing fallback... removed developer-style Simulate Move Closer button from final UI
+- [x] Final testing completed: manual accessibility checks, Android device testing, and Compose UI smoke tests
