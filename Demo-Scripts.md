@@ -1,12 +1,12 @@
 # Demo Scripts
-_Last updated: 2026-04-30_
+_Last updated: 2026-05-31_
 
 ## MVP Demo (5 min)
 1. Launch -> show **Intro screen** (Resume indicator if applicable).
 2. Tap **Start Hunt** -> objective picker appears.
 3. Select **Scenic** (or any single objective) -> Start Hunt -> verify destinations are filtered.
 4. Show clue tier 1 + distance (GPS or emulator location).
-5. Use **Simulate Move Closer** (or GPS) to progress to tier 2 -> tier 3.
+5. Use **Manual Reveal** (or GPS) to progress to tier 2 -> tier 3.
 6. After tier 3, **Destination Reveal (“Location Found”)** screen appears.
 7. Tap **Open in Maps** (geo intent; browser fallback works on emulator).
 8. Tap **Continue Hunt** (advances to next destination) or finish hunt if last destination.
