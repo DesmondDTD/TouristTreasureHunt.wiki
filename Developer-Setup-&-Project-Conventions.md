@@ -57,6 +57,12 @@ Android defaults. **Do not commit** keystores or `local.properties`.
 - Compose UI tests run from `app/src/androidTest/...` using `./gradlew connectedDebugAndroidTest`.
 - If Gradle fails with Compose BOM version conflicts, ensure the androidTest Compose BOM matches the project’s Compose BOM.
 
+## Final testing notes
+- Manual accessibility testing: font scaling, contrast, and button visibility on core screens.
+- Device testing: Android phone validation for Maps, offline cache, permissions, and resume behavior.
+- Manual functional testing: objective filtering, reveal flow, and hunt finalization.
+- Automated testing: Compose UI smoke tests for core UI behavior.
+
 ## Content sanity check
 - Verify app loads all destinations from JSON (Start Hunt button is enabled).
 - Test objective filtering by selecting one objective and confirming only the matching destinations appear.
