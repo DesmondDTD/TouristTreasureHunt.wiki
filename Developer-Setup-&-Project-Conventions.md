@@ -29,7 +29,9 @@ gradlew.bat assembleDebug
 - **CI:** GitHub Actions runs assemble, lint, unit/UI tests on pull requests.
 
 ## GPS Emulation
-- Emulator -> **Extended controls -> Location**: set `lat/lon` to test clue promotions (to test clue promotions).
+- Emulator → Extended Controls → Location: set latitude/longitude near a destination to test proximity promotion.
+- GPS proximity testing now works best with high-accuracy location updates.
+- Wait a few seconds after setting emulator coordinates for the distance and tier to update.
 - Tip: start far (> 3000 m), then step closer (≈1000 m → ≈250 m) to trigger tier promotion.
 
 ## Maps deep link testing
